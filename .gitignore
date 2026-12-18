@@ -1,0 +1,9 @@
+.env
+.env.*
+*.key
+*.pem
+seed-*
+wallet-*.json
+*.db
+*.sqlite
+node_modules/
